@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZyVora — Tecnología con carga</title>
+<meta name="description" content="ZyVora: gadgets y electrónica seleccionada, con la carga justa de potencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">⚡</span>
+      <span class="logo-text">Zy<span class="accent">Vora</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#ofertas">Ofertas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="cartToggle" aria-label="Abrir carrito">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Nuevo drop · Semana 29</p>
+      <h1>Tecnología que <span class="accent">se siente</span>, no solo se usa.</h1>
+      <p class="hero-sub">ZyVora selecciona gadgets con una curva de descarga honesta: specs reales, precio real, sin relleno de marketing.</p>
+      <div class="hero-cta">
+        <a href="#catalogo" class="btn btn-primary">Ver catálogo</a>
+        <a href="#ofertas" class="btn btn-ghost">Ofertas activas</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="pulse-trace" viewBox="0 0 600 160" preserveAspectRatio="none">
+        <path id="pulsePath" d="M0,80 L120,80 L145,30 L170,130 L195,80 L600,80" fill="none" stroke="url(#pulseGrad)" stroke-width="2.5"/>
+        <defs>
+          <linearGradient id="pulseGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FFB020" stop-opacity="0"/>
+            <stop offset="45%" stop-color="#FFB020" stop-opacity="1"/>
+            <stop offset="100%" stop-color="#34D399" stop-opacity="0.6"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <div class="charge-meter">
+        <span class="charge-label">CARGA</span>
+        <div class="charge-track"><div class="charge-fill" id="chargeFill"></div></div>
+        <span class="charge-value" id="chargeValue">0%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Category filter -->
+<section class="catalogo" id="catalogo">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Catálogo</h2>
+      <p class="section-sub">Filtra por categoría</p>
+    </div>
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-cat="todos">Todos</button>
+      <button class="filter-btn" data-cat="audio">Audio</button>
+      <button class="filter-btn" data-cat="computo">Cómputo</button>
+      <button class="filter-btn" data-cat="hogar">Hogar inteligente</button>
+      <button class="filter-btn" data-cat="wearables">Wearables</button>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- Offers strip -->
+<section class="ofertas" id="ofertas">
+  <div class="wrap ofertas-inner">
+    <div>
+      <p class="eyebrow"><span class="dot alt"></span> Descarga rápida</p>
+      <h2>Ofertas de esta semana</h2>
+    </div>
+    <p class="section-sub">Hasta 30% en productos seleccionados. Se recargan cada lunes.</p>
+  </div>
+</section>
+
+<!-- Contact / footer -->
+<footer class="site-footer" id="contacto">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text">Zy<span class="accent">Vora</span></span>
+      <p>Electrónica con criterio. Sin relleno.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tienda</h4>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#ofertas">Ofertas</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <a href="mailto:hola@zyvora.com">hola@zyvora.com</a>
+      <a href="#">Soporte</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ZyVora. Todos los derechos reservados.</span>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-head">
+    <h3>Tu carrito</h3>
+    <button class="icon-btn" id="cartClose" aria-label="Cerrar carrito">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cartTotal" class="mono">$0.00</span>
+    </div>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">Ir a pagar</button>
+  </div>
+</aside>
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<!-- Checkout modal -->
+<div class="modal-backdrop" id="checkoutModal">
+  <div class="modal checkout-modal">
+    <button class="icon-btn modal-close" id="checkoutClose" aria-label="Cerrar">✕</button>
+    <h3>Finalizar compra</h3>
+    <p class="section-sub" id="checkoutSummary"></p>
+    <div class="pay-methods">
+      <button class="pay-btn pay-stripe" id="payStripe">
+        <span>Pagar con tarjeta</span>
+        <span class="mono small">Stripe</span>
+      </button>
+      <button class="pay-btn pay-paypal" id="payPaypal">
+        <span>Pagar con PayPal</span>
+      </button>
+    </div>
+    <p class="checkout-note">Modo demo: aquí se conecta tu backend de Stripe/PayPal para procesar el cobro real.</p>
+  </div>
+</div>
+
+<!-- Product detail modal -->
+<div class="modal-backdrop" id="productModal">
+  <div class="modal product-modal" id="productModalContent"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
